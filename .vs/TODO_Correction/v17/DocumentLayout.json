@@ -1,0 +1,559 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\TODO_Correction\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FB0D0181-6F69-46C2-9B59-228C4F0401D0}|TODO_Correction\\TODO_Correction.csproj|d:\\todo_correction\\todo_correction\\views\\todos\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FB0D0181-6F69-46C2-9B59-228C4F0401D0}|TODO_Correction\\TODO_Correction.csproj|solutionrelative:todo_correction\\views\\todos\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB0D0181-6F69-46C2-9B59-228C4F0401D0}|TODO_Correction\\TODO_Correction.csproj|d:\\todo_correction\\todo_correction\\views\\todos\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FB0D0181-6F69-46C2-9B59-228C4F0401D0}|TODO_Correction\\TODO_Correction.csproj|solutionrelative:todo_correction\\views\\todos\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB0D0181-6F69-46C2-9B59-228C4F0401D0}|TODO_Correction\\TODO_Correction.csproj|d:\\todo_correction\\todo_correction\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FB0D0181-6F69-46C2-9B59-228C4F0401D0}|TODO_Correction\\TODO_Correction.csproj|solutionrelative:todo_correction\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB0D0181-6F69-46C2-9B59-228C4F0401D0}|TODO_Correction\\TODO_Correction.csproj|d:\\todo_correction\\todo_correction\\views\\shared\\_themetoggle.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FB0D0181-6F69-46C2-9B59-228C4F0401D0}|TODO_Correction\\TODO_Correction.csproj|solutionrelative:todo_correction\\views\\shared\\_themetoggle.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB0D0181-6F69-46C2-9B59-228C4F0401D0}|TODO_Correction\\TODO_Correction.csproj|d:\\todo_correction\\todo_correction\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FB0D0181-6F69-46C2-9B59-228C4F0401D0}|TODO_Correction\\TODO_Correction.csproj|solutionrelative:todo_correction\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB0D0181-6F69-46C2-9B59-228C4F0401D0}|TODO_Correction\\TODO_Correction.csproj|d:\\todo_correction\\todo_correction\\services\\cookiethemeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB0D0181-6F69-46C2-9B59-228C4F0401D0}|TODO_Correction\\TODO_Correction.csproj|solutionrelative:todo_correction\\services\\cookiethemeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB0D0181-6F69-46C2-9B59-228C4F0401D0}|TODO_Correction\\TODO_Correction.csproj|d:\\todo_correction\\todo_correction\\controllers\\themecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB0D0181-6F69-46C2-9B59-228C4F0401D0}|TODO_Correction\\TODO_Correction.csproj|solutionrelative:todo_correction\\controllers\\themecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB0D0181-6F69-46C2-9B59-228C4F0401D0}|TODO_Correction\\TODO_Correction.csproj|d:\\todo_correction\\todo_correction\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{FB0D0181-6F69-46C2-9B59-228C4F0401D0}|TODO_Correction\\TODO_Correction.csproj|solutionrelative:todo_correction\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB0D0181-6F69-46C2-9B59-228C4F0401D0}|TODO_Correction\\TODO_Correction.csproj|d:\\todo_correction\\todo_correction\\controllers\\todoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB0D0181-6F69-46C2-9B59-228C4F0401D0}|TODO_Correction\\TODO_Correction.csproj|solutionrelative:todo_correction\\controllers\\todoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB0D0181-6F69-46C2-9B59-228C4F0401D0}|TODO_Correction\\TODO_Correction.csproj|d:\\todo_correction\\todo_correction\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB0D0181-6F69-46C2-9B59-228C4F0401D0}|TODO_Correction\\TODO_Correction.csproj|solutionrelative:todo_correction\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB0D0181-6F69-46C2-9B59-228C4F0401D0}|TODO_Correction\\TODO_Correction.csproj|d:\\todo_correction\\todo_correction\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB0D0181-6F69-46C2-9B59-228C4F0401D0}|TODO_Correction\\TODO_Correction.csproj|solutionrelative:todo_correction\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB0D0181-6F69-46C2-9B59-228C4F0401D0}|TODO_Correction\\TODO_Correction.csproj|d:\\todo_correction\\todo_correction\\filters\\loggingfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB0D0181-6F69-46C2-9B59-228C4F0401D0}|TODO_Correction\\TODO_Correction.csproj|solutionrelative:todo_correction\\filters\\loggingfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB0D0181-6F69-46C2-9B59-228C4F0401D0}|TODO_Correction\\TODO_Correction.csproj|d:\\todo_correction\\todo_correction\\filters\\authenticationfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB0D0181-6F69-46C2-9B59-228C4F0401D0}|TODO_Correction\\TODO_Correction.csproj|solutionrelative:todo_correction\\filters\\authenticationfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB0D0181-6F69-46C2-9B59-228C4F0401D0}|TODO_Correction\\TODO_Correction.csproj|d:\\todo_correction\\todo_correction\\logs\\log_20251214.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{FB0D0181-6F69-46C2-9B59-228C4F0401D0}|TODO_Correction\\TODO_Correction.csproj|solutionrelative:todo_correction\\logs\\log_20251214.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB0D0181-6F69-46C2-9B59-228C4F0401D0}|TODO_Correction\\TODO_Correction.csproj|d:\\todo_correction\\todo_correction\\filters\\themefilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB0D0181-6F69-46C2-9B59-228C4F0401D0}|TODO_Correction\\TODO_Correction.csproj|solutionrelative:todo_correction\\filters\\themefilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB0D0181-6F69-46C2-9B59-228C4F0401D0}|TODO_Correction\\TODO_Correction.csproj|d:\\todo_correction\\todo_correction\\services\\fileloggerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB0D0181-6F69-46C2-9B59-228C4F0401D0}|TODO_Correction\\TODO_Correction.csproj|solutionrelative:todo_correction\\services\\fileloggerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB0D0181-6F69-46C2-9B59-228C4F0401D0}|TODO_Correction\\TODO_Correction.csproj|d:\\todo_correction\\todo_correction\\services\\iloggerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB0D0181-6F69-46C2-9B59-228C4F0401D0}|TODO_Correction\\TODO_Correction.csproj|solutionrelative:todo_correction\\services\\iloggerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB0D0181-6F69-46C2-9B59-228C4F0401D0}|TODO_Correction\\TODO_Correction.csproj|d:\\todo_correction\\todo_correction\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{FB0D0181-6F69-46C2-9B59-228C4F0401D0}|TODO_Correction\\TODO_Correction.csproj|solutionrelative:todo_correction\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB0D0181-6F69-46C2-9B59-228C4F0401D0}|TODO_Correction\\TODO_Correction.csproj|d:\\todo_correction\\todo_correction\\filters\\simplethemefilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB0D0181-6F69-46C2-9B59-228C4F0401D0}|TODO_Correction\\TODO_Correction.csproj|solutionrelative:todo_correction\\filters\\simplethemefilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB0D0181-6F69-46C2-9B59-228C4F0401D0}|TODO_Correction\\TODO_Correction.csproj|d:\\todo_correction\\todo_correction\\wwwroot\\css\\themes.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{FB0D0181-6F69-46C2-9B59-228C4F0401D0}|TODO_Correction\\TODO_Correction.csproj|solutionrelative:todo_correction\\wwwroot\\css\\themes.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB0D0181-6F69-46C2-9B59-228C4F0401D0}|TODO_Correction\\TODO_Correction.csproj|d:\\todo_correction\\todo_correction\\services\\ithemeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB0D0181-6F69-46C2-9B59-228C4F0401D0}|TODO_Correction\\TODO_Correction.csproj|solutionrelative:todo_correction\\services\\ithemeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB0D0181-6F69-46C2-9B59-228C4F0401D0}|TODO_Correction\\TODO_Correction.csproj|d:\\todo_correction\\todo_correction\\todo_correction.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{FB0D0181-6F69-46C2-9B59-228C4F0401D0}|TODO_Correction\\TODO_Correction.csproj|solutionrelative:todo_correction\\todo_correction.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB0D0181-6F69-46C2-9B59-228C4F0401D0}|TODO_Correction\\TODO_Correction.csproj|d:\\todo_correction\\todo_correction\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FB0D0181-6F69-46C2-9B59-228C4F0401D0}|TODO_Correction\\TODO_Correction.csproj|solutionrelative:todo_correction\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB0D0181-6F69-46C2-9B59-228C4F0401D0}|TODO_Correction\\TODO_Correction.csproj|d:\\todo_correction\\todo_correction\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FB0D0181-6F69-46C2-9B59-228C4F0401D0}|TODO_Correction\\TODO_Correction.csproj|solutionrelative:todo_correction\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB0D0181-6F69-46C2-9B59-228C4F0401D0}|TODO_Correction\\TODO_Correction.csproj|d:\\todo_correction\\todo_correction\\viewmodels\\todoaddvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB0D0181-6F69-46C2-9B59-228C4F0401D0}|TODO_Correction\\TODO_Correction.csproj|solutionrelative:todo_correction\\viewmodels\\todoaddvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB0D0181-6F69-46C2-9B59-228C4F0401D0}|TODO_Correction\\TODO_Correction.csproj|d:\\todo_correction\\todo_correction\\services\\sessionmanagerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB0D0181-6F69-46C2-9B59-228C4F0401D0}|TODO_Correction\\TODO_Correction.csproj|solutionrelative:todo_correction\\services\\sessionmanagerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB0D0181-6F69-46C2-9B59-228C4F0401D0}|TODO_Correction\\TODO_Correction.csproj|d:\\todo_correction\\todo_correction\\services\\isessionmanagerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB0D0181-6F69-46C2-9B59-228C4F0401D0}|TODO_Correction\\TODO_Correction.csproj|solutionrelative:todo_correction\\services\\isessionmanagerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB0D0181-6F69-46C2-9B59-228C4F0401D0}|TODO_Correction\\TODO_Correction.csproj|d:\\todo_correction\\todo_correction\\models\\todo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB0D0181-6F69-46C2-9B59-228C4F0401D0}|TODO_Correction\\TODO_Correction.csproj|solutionrelative:todo_correction\\models\\todo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB0D0181-6F69-46C2-9B59-228C4F0401D0}|TODO_Correction\\TODO_Correction.csproj|d:\\todo_correction\\todo_correction\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB0D0181-6F69-46C2-9B59-228C4F0401D0}|TODO_Correction\\TODO_Correction.csproj|solutionrelative:todo_correction\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB0D0181-6F69-46C2-9B59-228C4F0401D0}|TODO_Correction\\TODO_Correction.csproj|d:\\todo_correction\\todo_correction\\mappers\\todomapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB0D0181-6F69-46C2-9B59-228C4F0401D0}|TODO_Correction\\TODO_Correction.csproj|solutionrelative:todo_correction\\mappers\\todomapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB0D0181-6F69-46C2-9B59-228C4F0401D0}|TODO_Correction\\TODO_Correction.csproj|d:\\todo_correction\\todo_correction\\enums\\state.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB0D0181-6F69-46C2-9B59-228C4F0401D0}|TODO_Correction\\TODO_Correction.csproj|solutionrelative:todo_correction\\enums\\state.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 157,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{c9c0ae26-aa77-11d2-b3f0-0000f87570ee}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\TODO_Correction\\TODO_Correction\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "TODO_Correction\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\TODO_Correction\\TODO_Correction\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "TODO_Correction\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAACAAAAAAAAAAAAAUwDUAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-14T15:30:01.502Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CookieThemeService.cs",
+              "DocumentMoniker": "D:\\TODO_Correction\\TODO_Correction\\Services\\CookieThemeService.cs",
+              "RelativeDocumentMoniker": "TODO_Correction\\Services\\CookieThemeService.cs",
+              "ToolTip": "D:\\TODO_Correction\\TODO_Correction\\Services\\CookieThemeService.cs",
+              "RelativeToolTip": "TODO_Correction\\Services\\CookieThemeService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T15:19:27.739Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Add.cshtml",
+              "DocumentMoniker": "D:\\TODO_Correction\\TODO_Correction\\Views\\Todos\\Add.cshtml",
+              "RelativeDocumentMoniker": "TODO_Correction\\Views\\Todos\\Add.cshtml",
+              "ToolTip": "D:\\TODO_Correction\\TODO_Correction\\Views\\Todos\\Add.cshtml",
+              "RelativeToolTip": "TODO_Correction\\Views\\Todos\\Add.cshtml",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAACYAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-27T14:16:41.779Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\TODO_Correction\\TODO_Correction\\Views\\Todos\\Index.cshtml",
+              "RelativeDocumentMoniker": "TODO_Correction\\Views\\Todos\\Index.cshtml",
+              "ToolTip": "D:\\TODO_Correction\\TODO_Correction\\Views\\Todos\\Index.cshtml",
+              "RelativeToolTip": "TODO_Correction\\Views\\Todos\\Index.cshtml",
+              "ViewState": "AgIAACEAAAAAAAAAAAAUwDYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-14T14:53:19.3Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "D:\\TODO_Correction\\TODO_Correction\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "TODO_Correction\\Views\\Account\\Login.cshtml",
+              "ToolTip": "D:\\TODO_Correction\\TODO_Correction\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "TODO_Correction\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAUwCEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-14T15:17:07.126Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "_ThemeToggle.cshtml",
+              "DocumentMoniker": "D:\\TODO_Correction\\TODO_Correction\\Views\\Shared\\_ThemeToggle.cshtml",
+              "RelativeDocumentMoniker": "TODO_Correction\\Views\\Shared\\_ThemeToggle.cshtml",
+              "ToolTip": "D:\\TODO_Correction\\TODO_Correction\\Views\\Shared\\_ThemeToggle.cshtml",
+              "RelativeToolTip": "TODO_Correction\\Views\\Shared\\_ThemeToggle.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAcwAwAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-14T15:29:02.852Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ThemeController.cs",
+              "DocumentMoniker": "D:\\TODO_Correction\\TODO_Correction\\Controllers\\ThemeController.cs",
+              "RelativeDocumentMoniker": "TODO_Correction\\Controllers\\ThemeController.cs",
+              "ToolTip": "D:\\TODO_Correction\\TODO_Correction\\Controllers\\ThemeController.cs",
+              "RelativeToolTip": "TODO_Correction\\Controllers\\ThemeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T15:27:05.636Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "site.css",
+              "DocumentMoniker": "D:\\TODO_Correction\\TODO_Correction\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "TODO_Correction\\wwwroot\\css\\site.css",
+              "ToolTip": "D:\\TODO_Correction\\TODO_Correction\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "TODO_Correction\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-12-14T16:02:36.918Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\TODO_Correction\\TODO_Correction\\Program.cs",
+              "RelativeDocumentMoniker": "TODO_Correction\\Program.cs",
+              "ToolTip": "D:\\TODO_Correction\\TODO_Correction\\Program.cs",
+              "RelativeToolTip": "TODO_Correction\\Program.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAcwCkAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T14:28:06.549Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "TodosController.cs",
+              "DocumentMoniker": "D:\\TODO_Correction\\TODO_Correction\\Controllers\\TodosController.cs",
+              "RelativeDocumentMoniker": "TODO_Correction\\Controllers\\TodosController.cs",
+              "ToolTip": "D:\\TODO_Correction\\TODO_Correction\\Controllers\\TodosController.cs",
+              "RelativeToolTip": "TODO_Correction\\Controllers\\TodosController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T14:06:51.965Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "D:\\TODO_Correction\\TODO_Correction\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "TODO_Correction\\Controllers\\AccountController.cs",
+              "ToolTip": "D:\\TODO_Correction\\TODO_Correction\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "TODO_Correction\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAcwCYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T15:15:22.214Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AuthenticationFilter.cs",
+              "DocumentMoniker": "D:\\TODO_Correction\\TODO_Correction\\Filters\\AuthenticationFilter.cs",
+              "RelativeDocumentMoniker": "TODO_Correction\\Filters\\AuthenticationFilter.cs",
+              "ToolTip": "D:\\TODO_Correction\\TODO_Correction\\Filters\\AuthenticationFilter.cs",
+              "RelativeToolTip": "TODO_Correction\\Filters\\AuthenticationFilter.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAcwBYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T15:04:48.411Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "LoggingFilter.cs",
+              "DocumentMoniker": "D:\\TODO_Correction\\TODO_Correction\\Filters\\LoggingFilter.cs",
+              "RelativeDocumentMoniker": "TODO_Correction\\Filters\\LoggingFilter.cs",
+              "ToolTip": "D:\\TODO_Correction\\TODO_Correction\\Filters\\LoggingFilter.cs",
+              "RelativeToolTip": "TODO_Correction\\Filters\\LoggingFilter.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAcwCoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T15:07:14.063Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "FileLoggerService.cs",
+              "DocumentMoniker": "D:\\TODO_Correction\\TODO_Correction\\Services\\FileLoggerService.cs",
+              "RelativeDocumentMoniker": "TODO_Correction\\Services\\FileLoggerService.cs",
+              "ToolTip": "D:\\TODO_Correction\\TODO_Correction\\Services\\FileLoggerService.cs",
+              "RelativeToolTip": "TODO_Correction\\Services\\FileLoggerService.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAowCYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T15:09:22.83Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "log_20251214.txt",
+              "DocumentMoniker": "D:\\TODO_Correction\\TODO_Correction\\Logs\\log_20251214.txt",
+              "RelativeDocumentMoniker": "TODO_Correction\\Logs\\log_20251214.txt",
+              "ToolTip": "D:\\TODO_Correction\\TODO_Correction\\Logs\\log_20251214.txt",
+              "RelativeToolTip": "TODO_Correction\\Logs\\log_20251214.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAE0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-12-14T15:53:04.174Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ThemeFilter.cs",
+              "DocumentMoniker": "D:\\TODO_Correction\\TODO_Correction\\Filters\\ThemeFilter.cs",
+              "RelativeDocumentMoniker": "TODO_Correction\\Filters\\ThemeFilter.cs",
+              "ToolTip": "D:\\TODO_Correction\\TODO_Correction\\Filters\\ThemeFilter.cs",
+              "RelativeToolTip": "TODO_Correction\\Filters\\ThemeFilter.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T15:06:03.768Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ILoggerService.cs",
+              "DocumentMoniker": "D:\\TODO_Correction\\TODO_Correction\\Services\\ILoggerService.cs",
+              "RelativeDocumentMoniker": "TODO_Correction\\Services\\ILoggerService.cs",
+              "ToolTip": "D:\\TODO_Correction\\TODO_Correction\\Services\\ILoggerService.cs",
+              "RelativeToolTip": "TODO_Correction\\Services\\ILoggerService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T15:08:58.016Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "SimpleThemeFilter.cs",
+              "DocumentMoniker": "D:\\TODO_Correction\\TODO_Correction\\Filters\\SimpleThemeFilter.cs",
+              "RelativeDocumentMoniker": "TODO_Correction\\Filters\\SimpleThemeFilter.cs",
+              "ToolTip": "D:\\TODO_Correction\\TODO_Correction\\Filters\\SimpleThemeFilter.cs",
+              "RelativeToolTip": "TODO_Correction\\Filters\\SimpleThemeFilter.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAcwAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T15:35:20.861Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\TODO_Correction\\TODO_Correction\\appsettings.json",
+              "RelativeDocumentMoniker": "TODO_Correction\\appsettings.json",
+              "ToolTip": "D:\\TODO_Correction\\TODO_Correction\\appsettings.json",
+              "RelativeToolTip": "TODO_Correction\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-14T15:38:18.693Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "themes.css",
+              "DocumentMoniker": "D:\\TODO_Correction\\TODO_Correction\\wwwroot\\css\\themes.css",
+              "RelativeDocumentMoniker": "TODO_Correction\\wwwroot\\css\\themes.css",
+              "ToolTip": "D:\\TODO_Correction\\TODO_Correction\\wwwroot\\css\\themes.css",
+              "RelativeToolTip": "TODO_Correction\\wwwroot\\css\\themes.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-12-14T15:28:05.724Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "IThemeService.cs",
+              "DocumentMoniker": "D:\\TODO_Correction\\TODO_Correction\\Services\\IThemeService.cs",
+              "RelativeDocumentMoniker": "TODO_Correction\\Services\\IThemeService.cs",
+              "ToolTip": "D:\\TODO_Correction\\TODO_Correction\\Services\\IThemeService.cs",
+              "RelativeToolTip": "TODO_Correction\\Services\\IThemeService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T15:18:44.656Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "TODO_Correction",
+              "DocumentMoniker": "D:\\TODO_Correction\\TODO_Correction\\TODO_Correction.csproj",
+              "RelativeDocumentMoniker": "TODO_Correction\\TODO_Correction.csproj",
+              "ToolTip": "D:\\TODO_Correction\\TODO_Correction\\TODO_Correction.csproj",
+              "RelativeToolTip": "TODO_Correction\\TODO_Correction.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-14T15:03:44.693Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "D:\\TODO_Correction\\TODO_Correction\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "TODO_Correction\\Views\\_ViewStart.cshtml",
+              "ToolTip": "D:\\TODO_Correction\\TODO_Correction\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "TODO_Correction\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-14T14:53:12.421Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "D:\\TODO_Correction\\TODO_Correction\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "TODO_Correction\\Views\\_ViewImports.cshtml",
+              "ToolTip": "D:\\TODO_Correction\\TODO_Correction\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "TODO_Correction\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-14T14:53:07.152Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ISessionManagerService.cs",
+              "DocumentMoniker": "D:\\TODO_Correction\\TODO_Correction\\Services\\ISessionManagerService.cs",
+              "RelativeDocumentMoniker": "TODO_Correction\\Services\\ISessionManagerService.cs",
+              "ToolTip": "D:\\TODO_Correction\\TODO_Correction\\Services\\ISessionManagerService.cs",
+              "RelativeToolTip": "TODO_Correction\\Services\\ISessionManagerService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T16:24:48.108Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Todo.cs",
+              "DocumentMoniker": "D:\\TODO_Correction\\TODO_Correction\\Models\\Todo.cs",
+              "RelativeDocumentMoniker": "TODO_Correction\\Models\\Todo.cs",
+              "ToolTip": "D:\\TODO_Correction\\TODO_Correction\\Models\\Todo.cs",
+              "RelativeToolTip": "TODO_Correction\\Models\\Todo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T15:52:47.059Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "D:\\TODO_Correction\\TODO_Correction\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "TODO_Correction\\Models\\ErrorViewModel.cs",
+              "ToolTip": "D:\\TODO_Correction\\TODO_Correction\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "TODO_Correction\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T14:52:52.42Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "State.cs",
+              "DocumentMoniker": "D:\\TODO_Correction\\TODO_Correction\\Enums\\State.cs",
+              "RelativeDocumentMoniker": "TODO_Correction\\Enums\\State.cs",
+              "ToolTip": "D:\\TODO_Correction\\TODO_Correction\\Enums\\State.cs",
+              "RelativeToolTip": "TODO_Correction\\Enums\\State.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T14:01:38.952Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "SessionManagerService.cs",
+              "DocumentMoniker": "D:\\TODO_Correction\\TODO_Correction\\Services\\SessionManagerService.cs",
+              "RelativeDocumentMoniker": "TODO_Correction\\Services\\SessionManagerService.cs",
+              "ToolTip": "D:\\TODO_Correction\\TODO_Correction\\Services\\SessionManagerService.cs",
+              "RelativeToolTip": "TODO_Correction\\Services\\SessionManagerService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T15:25:35.027Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "TodoAddVM.cs",
+              "DocumentMoniker": "D:\\TODO_Correction\\TODO_Correction\\ViewModels\\TodoAddVM.cs",
+              "RelativeDocumentMoniker": "TODO_Correction\\ViewModels\\TodoAddVM.cs",
+              "ToolTip": "D:\\TODO_Correction\\TODO_Correction\\ViewModels\\TodoAddVM.cs",
+              "RelativeToolTip": "TODO_Correction\\ViewModels\\TodoAddVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T13:50:47.148Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "TodoMapper.cs",
+              "DocumentMoniker": "D:\\TODO_Correction\\TODO_Correction\\Mappers\\TodoMapper.cs",
+              "RelativeDocumentMoniker": "TODO_Correction\\Mappers\\TodoMapper.cs",
+              "ToolTip": "D:\\TODO_Correction\\TODO_Correction\\Mappers\\TodoMapper.cs",
+              "RelativeToolTip": "TODO_Correction\\Mappers\\TodoMapper.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAgwBkAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T16:16:22.015Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

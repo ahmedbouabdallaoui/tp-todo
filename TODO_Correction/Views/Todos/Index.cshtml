@@ -1,0 +1,55 @@
+﻿@model List<TODO_Correction.Models.Todo>
+
+@{
+    ViewData["Title"] = "Todo List";
+}
+
+<h1>Liste des Todos</h1>
+
+@if (Model != null && Model.Any())
+{
+    <table class="table">
+        <thead>
+            <tr>
+                <th>Libellé</th>
+                <th>Description</th>
+                <th>Date Limite</th>
+                <th>Statut</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var todo in Model)
+            {
+                <tr>
+                    <td>@todo.Libelle</td>
+                    <td>@todo.Description</td>
+                    <td>@todo.DateLimite.ToString("dd/MM/yyyy")</td>
+                    <td>
+                        @switch (todo.Statut)
+                        {
+                            case TODO_Correction.Enums.State.TODO:
+                                <span class="badge bg-secondary">À faire</span>
+                                break;
+                            case TODO_Correction.Enums.State.DOING:
+                                <span class="badge bg-warning">En cours</span>
+                                break;
+                            case TODO_Correction.Enums.State.DONE:
+                                <span class="badge bg-success">Terminé</span>
+                                break;
+                        }
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+
+<div class="mt-3">
+    <a asp-action="Add" class="btn btn-primary">
+        Ajouter un nouveau Todo
+    </a>
+</div>
+
+@section Scripts {
+    <!-- Empty section to prevent error -->
+}

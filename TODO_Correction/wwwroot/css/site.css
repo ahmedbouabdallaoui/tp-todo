@@ -1,0 +1,62 @@
+/* ONLY Dark Mode CSS Variables */
+:root {
+    /* Light theme (default Bootstrap) */
+}
+
+[data-theme="dark"] {
+    /* Dark theme overrides */
+    --bs-body-bg: #212529;
+    --bs-body-color: #f8f9fa;
+    --bs-border-color: #495057;
+    --bs-light-rgb: 33, 37, 41;
+    --bs-dark-rgb: 248, 249, 250;
+    /* Backgrounds */
+    background-color: #212529;
+    color: #f8f9fa;
+}
+
+    [data-theme="dark"] body {
+        background-color: #212529;
+        color: #f8f9fa;
+    }
+
+    [data-theme="dark"] .navbar {
+        background-color: #343a40 !important;
+        border-color: #495057;
+    }
+
+    [data-theme="dark"] .navbar-brand,
+    [data-theme="dark"] .nav-link {
+        color: #f8f9fa !important;
+    }
+
+    [data-theme="dark"] .card {
+        background-color: #343a40;
+        border-color: #495057;
+        color: #f8f9fa;
+    }
+
+    [data-theme="dark"] .table {
+        color: #f8f9fa;
+        --bs-table-bg: transparent;
+        --bs-table-striped-bg: rgba(255, 255, 255, 0.05);
+        --bs-table-hover-bg: rgba(255, 255, 255, 0.075);
+    }
+
+    [data-theme="dark"] .form-control,
+    [data-theme="dark"] .form-select {
+        background-color: #343a40;
+        border-color: #495057;
+        color: #f8f9fa;
+    }
+
+    [data-theme="dark"] .btn-outline-secondary {
+        color: #f8f9fa;
+        border-color: #6c757d;
+    }
+
+    [data-theme="dark"] .alert {
+        background-color: #343a40;
+        border-color: #495057;
+        color: #f8f9fa;
+    }
